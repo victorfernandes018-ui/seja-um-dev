@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seja um Dev</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Inter", sans-serif;
+      background-color: #0d1117;
+      color: #e6e6e6;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .search-container {
+      width: 100%;
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 15px 20px;
+      font-size: 1rem;
+      border-radius: 12px;
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      color: #fff;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .search-box:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 4px #3b82f6;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .content h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .features {
+      display: grid;
+      gap: 15px;
+    }
+
+    .card {
+      background-color: #161b22;
+      padding: 18px 20px;
+      border-radius: 12px;
+      border: 1px solid #2a2f36;
+      font-size: 1.05rem;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: #3b82f6;
+      box-shadow: 0 0 8px #3b82f6;
+    }
+
+    .card a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.7;
+      border-top: 1px solid #2a2f36;
+    }
+
+    footer a {
+      color: #3b82f6;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SEJA UM DEV</h1>
+</header>
+
+<div class="search-container">
+  <input type="text" placeholder="Buscar por linguagens, temas ou assuntos..." class="search-box" id="searchBox">
+</div>
+
+<div class="content">
+  <h2>Construa seu futuro na tecnologia</h2>
+
+  <p class="intro">
+    Este é um hub de conhecimento pensado para iniciantes que querem avançar com clareza e propósito.
+    Aqui você encontra materiais selecionados para que cada passo faça sentido no seu desenvolvimento como Dev.
+  </p>
+
+  <div class="features" id="features">
+    <!-- Cards serão inseridos aqui pelo JS -->
+  </div>
+</div>
+
+<footer>
+  <div>
+    <a href="#">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Alura</a>
+  </div>
+  <div style="margin-top: 8px;">© 2025 • Base de Conhecimento do Victor</div>
+</footer>
+
+<script>
+  const recursos = [
+    {
+      "nome": "Javascript",
+      "descricao": "Ser Dev não é difícil, é complexo. Aprenda a ser um Dev.",
+      "link": "https://youtu.be/1-w1RfGIov4?si=n-6gUIPxFsQlR6N0"
+    },
+    {
+      "nome": "Alura",
+      "descricao": "Alura é uma plataforma para sair do zero. Aprenda a ser um Dev.",
+      "link": "https://www.alura.com.br"
+    },
+    {
+      "nome": "Python",
+      "descricao": "A linguagem mais amigável para iniciantes. Simples, poderosa e usada em tudo — web, IA e automação.",
+      "link": "https://youtu.be/S9uPNppGsGo?si=o1VAMq5CrTjNmbIc"
+    },
+    {
+      "nome": "Java",
+      "descricao": "Linguagem robusta e muito usada no mercado de trabalho. Excelente para quem pensa em trabalhar em empresas grandes.",
+      "link": "https://youtu.be/sTX0UEplF54?si=hFcs1bomDREHlOPk"
+    },
+    {
+      "nome": "HTML5 e CSS",
+      "descricao": "HTML5 e CSS são linguagens que juntas constroem páginas web, onde o HTML5 estrutura o conteúdo (como textos, imagens e vídeos), e o CSS3 é responsável por estilizar esse conteúdo, definindo cores, fontes, layout e animações.",
+      "link": "https://youtu.be/Ejkb_YpuHWs?si=9UUg30zGHmIQ9gEO"
+    },
+    {
+      "nome": "Node.js",
+      "descricao": "Aprenda backend usando Javascript. Rápido, poderoso e muito presente nas empresas modernas.",
+      "link": "https://www.youtube.com/watch?v=DiXbJL3iWVs"
+    },
+    {
+      "nome": "PHP",
+      "descricao": "PHP é uma linguagem de script open-source de uso geral, muito utilizada no desenvolvimento web para criar sites e aplicações dinâmicas.",
+      "link": "https://youtu.be/TfsO0BGvGn0?si=ZVZFas3RstyVe9jg"
+    },
+    {
+      "nome": "Git & GitHub",
+      "descricao": "Controle suas versões como um profissional. GitHub é seu portfólio vivo no mundo Dev.",
+      "link": "https://www.youtube.com/watch?v=2alg7MQ6_sI"
+    },
+    {
+      "nome": "SQL",
+      "descricao": "Aprenda bancos de dados e domine como as aplicações guardam e manipulam informações.",
+      "link": "https://www.youtube.com/watch?v=Ofktsne-utM"
+    },
+    {
+      "nome": "Linux",
+      "descricao": "Entenda o sistema mais usado em servidores. Essencial para DevOps e backend.",
+      "link": "https://youtu.be/6nN2EglOqCM?si=vH1bXe1jDX3AJ5Tf"
+    }
+  ];
+
+  const featuresContainer = document.getElementById('features');
+  const searchBox = document.getElementById('searchBox');
+
+  function mostrarCards(lista) {
+    featuresContainer.innerHTML = '';
+    lista.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `<strong>${item.nome}</strong><p>${item.descricao}</p><a href="${item.link}" target="_blank">Acessar</a>`;
+      featuresContainer.appendChild(card);
+    });
+  }
+
+  mostrarCards(recursos);
+
+  // Busca simples
+  searchBox.addEventListener('input', () => {
+    const termo = searchBox.value.toLowerCase();
+    const filtrados = recursos.filter(r => 
+      r.nome.toLowerCase().includes(termo) || r.descricao.toLowerCase().includes(termo)
+    );
+    mostrarCards(filtrados);
+  });
+</script>
+
+</body>
+</html>
+
+
+

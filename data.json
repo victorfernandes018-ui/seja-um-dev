@@ -1,0 +1,53 @@
+[
+  {
+    "nome": "Javascript",
+    "descricao": "Ser Dev não é difícil, é complexo. Aprenda a ser um Dev.",
+    "link": "https://www.youtube.com/watch?v=oJlY11LpNvY"
+  },
+  {
+    "nome": "Alura",
+    "descricao": "Alura é uma plataforma para sair do zero. Aprenda a ser um Dev.",
+    "link": "https://www.alura.com.br"
+  },
+  {
+    "nome": "Python",
+    "descricao": "A linguagem mais amigável para iniciantes. Simples, poderosa e usada em tudo — web, IA e automação.",
+    "link": "https://www.youtube.com/watch?v=VW6LYuli7VU"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem robusta e muito usada no mercado de trabalho. Excelente para quem pensa em trabalhar em empresas grandes.",
+    "link": "https://www.youtube.com/watch?v=Qgl81fPcLc8"
+  },
+  {
+    "nome": "React",
+    "descricao": "A biblioteca mais popular do mundo para criar interfaces modernas. Ideal para quem quer ser front-end.",
+    "link": "https://www.youtube.com/watch?v=4UZrsTqkcW4"
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Aprenda backend usando Javascript. Rápido, poderoso e muito presente nas empresas modernas.",
+    "link": "https://www.youtube.com/watch?v=DiXbJL3iWVs"
+  },
+  {
+    "nome": "HTML & CSS",
+    "descricao": "A base de **tudo** no desenvolvimento web. Essencial para qualquer caminho dentro da programação.",
+    "link": "https://www.youtube.com/watch?v=3oSIqIqzN3M"
+  },
+  {
+    "nome": "Git & GitHub",
+    "descricao": "Controle suas versões como um profissional. GitHub é seu portfólio vivo no mundo Dev.",
+    "link": "https://www.youtube.com/watch?v=2alg7MQ6_sI"
+  },
+  {
+    "nome": "SQL",
+    "descricao": "Aprenda bancos de dados e domine como as aplicações guardam e manipulam informações.",
+    "link": "https://www.youtube.com/watch?v=Ofktsne-utM"
+  },
+  {
+    "nome": "Linux",
+    "descricao": "Entenda o sistema mais usado em servidores. Essencial para DevOps e backend.",
+    "link": "https://www.youtube.com/watch?v=uk1sn0QmcR4"
+  }
+]
+
